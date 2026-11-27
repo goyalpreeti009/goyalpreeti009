@@ -51,8 +51,10 @@
 ### 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://github.com/goyalpreeti009"><img src="https://skillicons.dev/icons?i=github" /></a>
-  <a href="mailto:goyalpreeti009@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+  <a href="https://github.com/goyalpreeti009"><img src="https://go-skill-icons.vercel.app/api/icons?i=github" /></a>
+  <a href="https://www.linkedin.com/in/goyal-preeti"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin" /></a>
+  <a href="https://leetcode.com/u/preety_code/"><img src="https://go-skill-icons.vercel.app/api/icons?i=leetcode" /></a>
+  <a href="mailto:goyalpreeti009@gmail.com"><img src="https://go-skill-icons.vercel.app/api/icons?i=gmail" /></a>
 </p>
 
 <div align="center">
