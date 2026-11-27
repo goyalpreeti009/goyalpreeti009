@@ -17,7 +17,7 @@
 
 **Languages & Systems Core**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,linux,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,git,github,vscode" />
 </p>
 
 **Computer Vision & Edge Frameworks**
@@ -43,7 +43,7 @@
 > ### 📄 Looking for a Software Development Intern?
 > I focus on building scalable web tools, integrating AI-driven APIs, and writing efficient code.
 > 
-> 👉 **[Download My Resume](https://docs.google.com/document/d/1sFDYY4Gxto7--Lw6RfNXq34ZEg0R30qoWNr3zQQncfI/edit?usp=sharing)**  
+> 👉 **[Download My Resume](https://1drv.ms/w/c/5450a0e1308e69e1/IQBvxq95jN14TbH7U1XhXvT3ARKy7DPYfqX2snJngv5XI4k?e=oyNP4R)**  
 > 📬 Direct Email: **[goyalpreeti009@gmail.com](mailto:goyalpreeti009@gmail.com)**
 
 ---
