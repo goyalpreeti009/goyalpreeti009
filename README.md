@@ -29,12 +29,17 @@
 
 ### 🚀 Key Projects
 
-* 🤟 **[ASL Hand Sign Detection](https://github.com/goyalpreeti009/asl-hand-sign-detection)**  
-  * Real-time gesture recognition pipeline utilizing custom-trained YOLOv8 and optimized frame processing.
-  * Focuses on low-latency camera stream ingestion and multi-class hand localization.
-* 🤖 **[GitHub Codebase Assistant](https://github.com/goyalpreeti009/github-codebase-assistant)**  
-  * Code intelligence tool leveraging Gemini API for contextual repo analysis and developer workflow acceleration.
+- 🤟 **[ASL Hand Sign Detection](https://github.com/goyalpreeti009/asl-hand-sign-detection)**  
+  - Real-time gesture recognition pipeline utilizing custom-trained YOLOv8 and optimized frame processing.
+  - Focuses on low-latency camera stream ingestion and multi-class hand localization.
+- 🤖 **[GitHub Codebase Assistant](https://github.com/goyalpreeti009/github-codebase-assistant)**  
+  - Code intelligence tool leveraging Gemini API for contextual repo analysis and developer workflow acceleration.
 
+---
+
+### 🏆 Open Source 
+
+- 🌐 **GSSoC 2026 Contributor** — Ranked **Top 4%** globally (`#1,672 / 47,924`); optimized `YOLOv8n` inference to **42.92 FPS** via `OpenVINO INT8` quantization and shipped backend/sandbox PRs across `Eagle`, `Hybrid Recommender`, `SuperBrowser`, and `Heliox-OS`.
 ---
 
 ### 💼 Work & Research Opportunities
