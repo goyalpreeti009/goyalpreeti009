@@ -50,7 +50,8 @@
 > 
 > 👉 **[Download My Resume](https://1drv.ms/w/c/5450a0e1308e69e1/IQBvxq95jN14TbH7U1XhXvT3ARKy7DPYfqX2snJngv5XI4k?e=oyNP4R)**  
 > 📬 Direct Email: **[goyalpreeti009@gmail.com](mailto:goyalpreeti009@gmail.com)**
-
+> 
+> Portfolio : https://goyalpreeti009.github.io/Portfolio/
 ---
 
 ### 🌐 Connect With Me
