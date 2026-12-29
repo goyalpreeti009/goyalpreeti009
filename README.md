@@ -54,14 +54,23 @@
 > Portfolio : https://goyalpreeti009.github.io/Portfolio/
 ---
 
+<div align="center">
+
 ### 🌐 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/goyalpreeti009"><img src="https://go-skill-icons.vercel.app/api/icons?i=github" /></a>
-  <a href="https://www.linkedin.com/in/goyal-preeti"><img src="https://go-skill-icons.vercel.app/api/icons?i=linkedin" /></a>
-  <a href="https://leetcode.com/u/preety_code/"><img src="https://go-skill-icons.vercel.app/api/icons?i=leetcode" /></a>
-  <a href="mailto:goyalpreeti009@gmail.com"><img src="https://go-skill-icons.vercel.app/api/icons?i=gmail" /></a>
+<p align="center">
+  <a href="https://goyalpreeti009.github.io/Portfolio/" target="_blank"><img src="https://img.icons8.com/fluency/48/domain.png" width="38" height="38" alt="Portfolio" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/goyalpreeti009" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="38" height="38" alt="GitHub" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="38" height="38" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/u/preety_code/" target="_blank"><img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" width="38" height="38" alt="LeetCode" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:your-email@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="38" height="38" alt="Email" /></a>
 </p>
+
+</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,15,30&height=100&section=footer"/>
