@@ -63,11 +63,11 @@
   &nbsp;&nbsp;
   <a href="https://github.com/goyalpreeti009" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="38" height="38" alt="GitHub" /></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="38" height="38" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/goyal-preeti/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="38" height="38" alt="LinkedIn" /></a>
   &nbsp;&nbsp;
   <a href="https://leetcode.com/u/preety_code/" target="_blank"><img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" width="38" height="38" alt="LeetCode" /></a>
   &nbsp;&nbsp;
-  <a href="mailto:your-email@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="38" height="38" alt="Email" /></a>
+  <a href="mailto:goyalpreeti009@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="38" height="38" alt="Email" /></a>
 </p>
 
 </div>
